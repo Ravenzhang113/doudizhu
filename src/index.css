@@ -1,0 +1,175 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-table: #8B1A1A;
+  --color-table-dark: #6B1010;
+  --color-gold: #D4A017;
+  --color-gold-light: #F0D060;
+  --color-cream: #FFF9F0;
+  --color-cream-dark: #F5EDE0;
+  --color-text: #2D1810;
+  --color-text-secondary: #8B7355;
+  --color-win: #1B8C1B;
+  --color-lose: #CC3333;
+}
+
+html {
+  -webkit-tap-highlight-color: transparent;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: "Noto Sans SC", -apple-system, BlinkMacSystemFont, sans-serif;
+  background-color: #8B1A1A;
+  color: #2D1810;
+  overscroll-behavior: none;
+}
+
+/* 牌桌背景 */
+.bg-table {
+  background: linear-gradient(180deg, #9B2020 0%, #7B1515 40%, #6B1010 100%);
+  min-height: 100vh;
+}
+
+/* 面板 - 白色/米色背景，高对比度 */
+.panel {
+  background: #FFF9F0;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+}
+
+/* 次级面板 */
+.panel-subtle {
+  background: #F5EDE0;
+  border-radius: 10px;
+}
+
+/* 金色按钮 */
+.btn-gold {
+  background: linear-gradient(180deg, #F0D060 0%, #D4A017 100%);
+  color: #5C3A10;
+  font-weight: 600;
+  box-shadow: 0 2px 6px rgba(180, 130, 20, 0.4), inset 0 1px 0 rgba(255,255,255,0.3);
+}
+
+.btn-gold:active {
+  background: linear-gradient(180deg, #E0C050 0%, #C49010 100%);
+  transform: scale(0.98);
+}
+
+/* 红色按钮 */
+.btn-red {
+  background: linear-gradient(180deg, #E04040, #C02020);
+  color: white;
+  font-weight: 600;
+  box-shadow: 0 2px 6px rgba(180, 30, 30, 0.3);
+}
+
+.btn-red:active {
+  background: linear-gradient(180deg, #D03030, #B01010);
+  transform: scale(0.98);
+}
+
+/* 轮廓按钮 */
+.btn-outline {
+  background: rgba(255,255,255,0.15);
+  border: 1.5px solid rgba(255,255,255,0.4);
+  color: #FFF9F0;
+  font-weight: 500;
+}
+
+.btn-outline:active {
+  background: rgba(255,255,255,0.25);
+}
+
+/* 白色轮廓按钮 */
+.btn-outline-light {
+  background: transparent;
+  border: 1.5px solid #D4A017;
+  color: #D4A017;
+  font-weight: 500;
+}
+
+.btn-outline-light:active {
+  background: rgba(212, 160, 23, 0.1);
+}
+
+/* 警告按钮 */
+.btn-warn {
+  background: #FFF3E0;
+  border: 1.5px solid #E0A020;
+  color: #A07010;
+  font-weight: 500;
+}
+
+.btn-warn:active {
+  background: #FFEBC0;
+}
+
+/* 危险按钮 */
+.btn-danger {
+  background: #FFF0F0;
+  border: 1.5px solid #CC3333;
+  color: #CC3333;
+  font-weight: 500;
+}
+
+.btn-danger:active {
+  background: #FFE0E0;
+}
+
+/* 弹窗遮罩 */
+.overlay {
+  background: rgba(60, 15, 15, 0.6);
+  backdrop-filter: blur(6px);
+}
+
+/* 弹窗面板 */
+.modal {
+  background: #FFF9F0;
+  border-radius: 16px;
+  box-shadow: 0 12px 40px rgba(0,0,0,0.3);
+}
+
+/* 输入框 */
+.input-field {
+  background: white;
+  border: 1.5px solid #D5C8B0;
+  color: #2D1810;
+  border-radius: 10px;
+}
+
+.input-field::placeholder {
+  color: #BBA880;
+}
+
+.input-field:focus {
+  outline: none;
+  border-color: #D4A017;
+  box-shadow: 0 0 0 3px rgba(212, 160, 23, 0.15);
+}
+
+/* 地主选中效果 */
+.landlord-active {
+  background: linear-gradient(180deg, #FFE8A0, #FFD050);
+  border: 2.5px solid #D4A017;
+  box-shadow: 0 0 16px rgba(212, 160, 23, 0.4);
+}
+
+/* 分隔线 */
+.divider {
+  height: 1px;
+  background: linear-gradient(to right, transparent, #D5C8B0, transparent);
+}
+
+/* 隐藏 number input spinner */
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+input[type="number"] {
+  -moz-appearance: textfield;
+}
